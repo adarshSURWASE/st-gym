@@ -12,17 +12,15 @@ The backend handles user authentication and data storage using **PostgreSQL data
 
 ## Technologies Used
 
-**Frontend**
-
-* HTML
-* CSS
-* JavaScript
-
 **Backend**
-
 * Java
 * JSP (Java Server Pages)
 * Java Servlets
+  
+**Frontend**
+* HTML
+* CSS
+* JavaScript
 
 **Database**
 
