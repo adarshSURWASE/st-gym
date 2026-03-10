@@ -1,0 +1,26 @@
+/* Remove animated background only for join page */
+body {
+    background: #111;   /* simple dark background */
+}
+
+/* Make form section clean and centered */
+.section {
+    background-color: #ffffff;
+    margin: 60px auto;
+    padding: 40px;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* Improve button look */
+.join-form button {
+    background-color: orange;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.join-form button:hover {
+    background-color: darkorange;
+}

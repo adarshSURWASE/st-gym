@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Join Now - ST FITNESS</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="join.css">
+
+<style>
+
+body{
+    font-family: Arial;
+    text-align:center;
+}
+
+.section{
+    padding:40px;
+}
+
+.join-form{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+    margin:auto;
+}
+
+.join-form input,
+.join-form select{
+    margin:10px;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    background:red;
+    color:white;
+    border:none;
+}
+
+#qrBox{
+    margin-top:20px;
+    display:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>ST FITNESS</h1>
+<p>Join Our Fitness Family</p>
+</header>
+
+<nav>
+<a href="index.jsp">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+<a href="join.html">Join</a>
+</nav>
+
+<section class="section">
+
+<h2>Join ST FITNESS</h2>
+
+<form class="join-form" action="join" method="post">
+
+<input type="text" name="fullname" placeholder="Full Name" required>
+
+<input type="number" name="age" placeholder="Age" required>
+
+<input type="text" name="phone" placeholder="Phone Number" required>
+
+<input type="email" name="email" placeholder="Email Address" required>
+
+
+<select name="plan" id="planSelect" required>
+
+<option value="">Select Membership Plan</option>
+
+<option value="1">1 Month – ₹1500</option>
+
+<option value="3">3 Months – ₹3500</option>
+
+<option value="6">6 Months – ₹6500</option>
+
+<option value="12">12 Months – ₹11000</option>
+
+</select>
+
+
+<!-- QR Code Box -->
+
+<div id="qrBox">
+
+<h3>Scan QR Code To Pay</h3>
+
+<img id="qrImage" width="200">
+
+<p>After payment click Join Now</p>
+
+</div>
+
+
+<button type="submit">Join Now</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 ST FITNESS</p>
+
+</footer>
+
+
+<script>
+
+const planSelect = document.getElementById("planSelect");
+const qrBox = document.getElementById("qrBox");
+const qrImage = document.getElementById("qrImage");
+
+planSelect.addEventListener("change", function(){
+
+let plan = this.value;
+
+if(plan === "1")
+{
+qrImage.src="image/qr1.png";
+}
+
+else if(plan === "3")
+{
+qrImage.src="image/qr3.png";
+}
+
+else if(plan === "6")
+{
+qrImage.src="image/qr6.png";
+}
+
+else if(plan === "12")
+{
+qrImage.src="image/qr12.png";
+}
+
+qrBox.style.display="block";
+
+});
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #111;
+    color: white;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hed-contenar{
+    align-items: center;
+    display: flex;
+    text-align: center;
+    margin-left: 30%;
+    
+}
+
+.hedr-msg{
+    text-align: center;
+    margin-left: 75px;
+}
+
+.logo {
+    width: 120px;     
+    border-radius: 20%;
+}
+
+
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.hero {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: orange;
+    cursor: pointer;
+}
+
+.information{
+      background-image: url("https://static.vecteezy.com/system/resources/thumbnails/037/170/421/small_2x/ai-generated-a-gym-with-dark-exercise-equipment-free-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 300px;          /* section height */
+    color: rgb(230, 229, 229);
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    
+}
+
+.hero button:hover {
+    background-color: darkorange;
+}
+
+.section {
+    background-color: white;
+    margin: 20px;
+    padding: 40px;
+    text-align: center;
+    
+}
+
+.services-img{
+    background-image: url("image/service.webp");
+    color: white;
+}
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.join-form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.join-form input,
+.join-form select {
+    padding: 10px;
+    font-size: 16px;
+}
+
+.join-form button {
+    padding: 10px;
+    background-color: orange;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.join-form button:hover {
+    background-color: darkorange;
+}
+
+.map-icon {
+    width: 18px;
+    vertical-align: middle;
+}
+
+.map-container {
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    text-align: center;
+}
+
+.image-text {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.image-text img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.why-bg {
+    background-image: url("image/back-section.avif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+.why-coment{
+    align-items: center;
+    text-align: center;
+}
+
+/* ===== BODY ANIMATION ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #000000, #111111, #1a1a1a, #0d0d0d);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+}
+
+/* Moving Gradient Animation */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
